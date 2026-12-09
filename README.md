@@ -4,8 +4,8 @@ An openly-licensed, continuously-updated dataset of live **Web3, crypto and
 blockchain job postings**, aggregated from company career pages and normalized
 into one clean schema.
 
-- **2,418** active jobs · **835** with published salary
-- Last updated: `2026-12-08` (refreshed daily)
+- **2,346** active jobs · **807** with published salary
+- Last updated: `2026-12-09` (refreshed daily)
 - Landing page & docs: https://www.maneki.work/data
 
 ## What's here
