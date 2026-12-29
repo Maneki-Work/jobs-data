@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T02:15:20.088Z",
+  "generated_at": "2026-12-29T04:17:02.158Z",
   "site_url": "https://maneki.work",
   "access": {
     "sample": "sample.json — 100 most recent active jobs, refreshed nightly",
@@ -8,11 +8,11 @@
     "live_feeds": "https://maneki.work/feed.xml (RSS, hourly) · https://maneki.work/llms.txt"
   },
   "counts": {
-    "total_active": 2195,
-    "posted_last_24h": 3,
-    "posted_last_7d": 135,
-    "posted_last_30d": 797,
-    "with_salary": 758
+    "total_active": 2476,
+    "posted_last_24h": 14,
+    "posted_last_7d": 137,
+    "posted_last_30d": 897,
+    "with_salary": 777
   },
   "fields": [
     "id",
